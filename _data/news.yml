@@ -1,0 +1,95 @@
+# News items, newest first. `date` is shown as written.
+# `text` may contain HTML (links, <em>, ...).
+
+- date: Dec 2026
+  text: >-
+    Invited talk <em>"World Models as the Route to Zero-Shot Robotics"</em> at the
+    <a href="https://neurips.cc/virtual/2026/workshop/137521">8th Robot Learning Workshop</a> at NeurIPS 2026 in Sydney.
+
+- date: Dec 2026
+  text: >-
+    <a href="https://openreview.net/forum?id=zMg1DbxZ0d">PROWL-MARL</a>, our work on active, failure-driven continual
+    learning for multi-agent world models, will be presented at the
+    <a href="https://neurips.cc/virtual/2026/workshop/137499">NeurIPS 2026 Workshop on Continual World Models</a>.
+
+- date: Aug 2026
+  text: >-
+    New paper: <a href="https://arxiv.org/abs/2608.16829">CaliBench</a> asks whether the stochastic dynamics of
+    video world models are physically calibrated.
+
+- date: "2026"
+  text: >-
+    Invited talk <em>"World Models as Engine for (Multi-)Agent Reasoning and Control"</em> at the
+    Rank Prize Symposium on World Models.
+
+- date: Jul 2026
+  text: >-
+    Invited talk <em>"Learning the World for Gaming"</em> at the AI for Gaming Workshop at ICML 2026 in Seoul.
+
+- date: May 2026
+  text: >-
+    Check out <a href="https://odyssey.ml/the-making-of-starchild-1">Starchild-1</a>, an autoregressive model for joint
+    audio-video generation!
+
+- date: May 2026
+  text: >-
+    New paper: <a href="https://arxiv.org/abs/2605.18803">PROWL</a>, a reinforcement learning framework that finds and
+    fixes the failure modes of action-conditioned world models.
+
+- date: Jun 2025
+  text: >-
+    I joined the research team at <a href="https://odyssey.ml">Odyssey</a> in London to work on interactive generative
+    world models.
+
+- date: Jun 2025
+  text: Recognized as an Outstanding Reviewer at CVPR 2025.
+
+- date: Nov 2024
+  text: >-
+    <a href="https://jennyseidenschwarz.github.io/DynOMo.github.io/">DynOMo</a>: Online Point Tracking by Dynamic
+    Online Monocular Gaussian Reconstruction was accepted to 3DV 2025!
+
+- date: Aug 2024
+  text: >-
+    <a href="https://deformgs.github.io">DeformGS</a>: Scene Flow in Highly Deformable Scenes for Deformable Object
+    Manipulation was accepted to WAFR 2024!
+
+- date: Aug 2024
+  text: I started another internship with NVIDIA in Santa Clara, CA!
+
+- date: Feb 2024
+  text: >-
+    <a href="https://research.nvidia.com/labs/dvl/projects/semoli">SeMoLi</a>: What Moves Together Belongs Together
+    was accepted to CVPR 2024!
+
+- date: Dec 2023
+  text: I will join the group of Prof. Deva Ramanan at CMU as a visiting PhD student from February!
+
+- date: Dec 2023
+  text: After submitting the results of my internship to CVPR, I'm back at the university!
+
+- date: Feb 2023
+  text: >-
+    <a href="https://arxiv.org/abs/2206.04656">Simple Cues Lead to a Strong Multi-Object Tracker</a> was accepted to
+    CVPR 2023!
+
+- date: Feb 2023
+  text: I joined NVIDIA for a 10-month internship working on LiDAR point clouds!
+
+- date: Jul 2022
+  text: I attended the International Computer Vision Summer School in Sicily!
+
+- date: Jun 2022
+  text: >-
+    We gave our <a href="https://dvsml2022-tutorial.github.io/index.html">tutorial on Deep Visual Similarity
+    Learning</a> at CVPR 2022!
+
+- date: Apr 2022
+  text: >-
+    <a href="https://arxiv.org/abs/2204.01509">The Group Loss++</a>: A Deeper Look into Group Loss for Deep Metric
+    Learning was accepted to PAMI!
+
+- date: May 2021
+  text: >-
+    <a href="https://arxiv.org/abs/2102.07753">Learning Intra-Batch Connections for Deep Metric Learning</a> was
+    accepted to ICML 2021!

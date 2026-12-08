@@ -1,0 +1,8 @@
+<ul class="social-links{% if include.class %} {{ include.class }}{% endif %}">
+  <li><a href="{{ site.links.scholar }}" aria-label="Google Scholar" title="Google Scholar">{% include icon.html name="scholar" %}<span>Scholar</span></a></li>
+  <li><a href="{{ site.links.github }}" aria-label="GitHub" title="GitHub">{% include icon.html name="github" %}<span>GitHub</span></a></li>
+  <li><a href="{{ site.links.linkedin }}" aria-label="LinkedIn" title="LinkedIn">{% include icon.html name="linkedin" %}<span>LinkedIn</span></a></li>
+  <li><a href="{{ site.links.x }}" aria-label="X" title="X">{% include icon.html name="x" %}<span>X</span></a></li>
+  <li><a href="mailto:{{ site.email }}" aria-label="Email" title="Email">{% include icon.html name="email" %}<span>Email</span></a></li>
+  <li><a href="{{ site.cv_url }}" aria-label="CV (PDF)" title="CV (PDF)">{% include icon.html name="cv" %}<span>CV</span></a></li>
+</ul>

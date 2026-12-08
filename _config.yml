@@ -16,11 +16,24 @@
 title: Jenny Seidenschwarz
 # email: jenny.seidenschwarz@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Jenny Seidenschwarz, PhD student Computer Vision, Technical University of Munich
+  Jenny Seidenschwarz, Research Scientist at Odyssey working on generative world models.
 baseurl: "" # the subpath of your site, e.g. /blog
 domain: jennyseidenschwarz.github.io
-url: "https://jennyseidenschwarz.github.io/" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://jennyseidenschwarz.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 # github_username:  JennySeidenschwarz
+
+# Profile shown on the home page and in the footer
+role: Member of Technical Staff, Research Scientist
+affiliation: Odyssey
+affiliation_url: https://odyssey.ml
+location: London, UK
+email: jenny.seidenschwarz@gmail.com
+cv_url: https://drive.google.com/file/d/1ZaMWc6Upgf2gX23NNAX2wjVXOk7Jnhvb/view?usp=sharing
+links:
+  scholar: https://scholar.google.com/citations?user=7AiuDocAAAAJ&hl=en
+  github: https://github.com/JennySeidenschwarz
+  linkedin: https://www.linkedin.com/in/jenny-seidenschwarz
+  x: https://x.com/jennyseidensch1
 
 # Build settings
 markdown: kramdown
@@ -30,9 +43,9 @@ plugins:
 
 header_pages:
  - index.md
- - publications.md
- - talks.md
- - cv.md
+ - publications.html
+ - talks.html
+ - cv.html
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list

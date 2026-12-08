@@ -1,0 +1,17 @@
+---
+layout: page
+title: Publications
+subtitle: See also my <a href="https://scholar.google.com/citations?user=7AiuDocAAAAJ&hl=en">Google Scholar</a> profile. * denotes equal contribution.
+---
+
+{%- assign by_year = site.data.publications | group_by: "year" -%}
+{%- for group in by_year -%}
+<section class="year-group">
+  <h2 class="year-label">{{ group.name }}</h2>
+  <div class="pub-list">
+    {%- for pub in group.items -%}
+      {% include pub-item.html pub=pub %}
+    {%- endfor -%}
+  </div>
+</section>
+{%- endfor -%}

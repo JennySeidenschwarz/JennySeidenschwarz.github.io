@@ -1,0 +1,60 @@
+# Talks, newest first. `image` and `video` are optional.
+
+- title: World Models as the Route to Zero-Shot Robotics
+  event: 8th Robot Learning Workshop, NeurIPS 2026
+  place: Sydney
+  year: 2026
+  url: https://neurips.cc/virtual/2026/workshop/137521
+
+- title: World Models as Engine for (Multi-)Agent Reasoning and Control
+  event: Rank Prize Symposium on World Models
+  year: 2026
+
+- title: Learning the World for Gaming
+  event: AI for Gaming Workshop, ICML 2026
+  place: Seoul
+  year: 2026
+
+- title: "Dynamic Vision: From 2D Multi-Object to 3D Point Tracking"
+  event: Google Research
+  place: Munich
+  year: 2025
+
+- title: Exploiting Motion Patterns for 3D Vision
+  event: TU Vienna
+  place: Vienna
+  year: 2024
+
+- title: Simple Cues Lead to a Strong Multi-Object Tracker
+  event: Tracking and Its Many Guises Workshop, CVPR 2023
+  place: Vancouver
+  year: 2023
+  url: http://taodataset.org/workshop/cvpr23/
+  image: imgs/thumbs/talk-ghost.jpg
+  video: https://www.youtube.com/watch?v=3gozhzOHwE0
+  description: >-
+    I presented our CVPR 2023 paper <a href="https://arxiv.org/abs/2206.04656">GHOST</a> in the "Tracking and Its Many
+    Guises" workshop. It was great fun to get grilled with questions and to hear all the other talks.
+
+- title: Tutorial on Deep Visual Similarity and Metric Learning
+  event: CVPR 2022
+  place: New Orleans
+  year: 2022
+  url: https://dvsml2022-tutorial.github.io/index.html
+  image: imgs/thumbs/talk-dvsml.jpg
+  video: https://www.youtube.com/watch?v=YAW9vsdwRfA
+  description: >-
+    Together with Dr. Timo Milbich and Prof. Björn Ommer (LMU Munich), we introduced learning visual similarity:
+    objective functions, best practices and its many uses. I gave the talks "Best Practices in DML" and
+    "Connections between DML and Other Fields".
+
+- title: Learning Intra-Batch Connections for Deep Metric Learning
+  event: ICML 2021
+  place: Online
+  year: 2021
+  url: https://arxiv.org/abs/2102.07753
+  image: imgs/thumbs/talk-icml21.jpg
+  video: https://www.youtube.com/watch?v=PpZSGatETPs
+  description: >-
+    My first top-tier conference paper. ICML was still online that year, so at least there is a recording of the
+    presentation!

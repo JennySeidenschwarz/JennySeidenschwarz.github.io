@@ -1,0 +1,141 @@
+# Publications, newest first.
+# `authors`: "Jenny Seidenschwarz" is highlighted automatically. Use * for equal contribution.
+# `image`: path to a thumbnail, or leave out to show a text placeholder with `short`.
+# `selected: true` puts the paper in the "Selected publications" list on the home page.
+
+- title: "CaliBench: Are the Stochastic Dynamics of Video World Models Physically Calibrated?"
+  short: CaliBench
+  authors: Jonathan Sadeghi, Jenny Seidenschwarz, Jesse Allardice, Sirish Srinivasan, Benjamin Graham, Jeffrey Hawke
+  venue: arXiv
+  year: 2026
+  selected: true
+  description: >-
+    A benchmark for whether video world models reproduce the outcome distributions of stochastic physical events.
+    Outcomes are scored in a physically interpretable discrete space, such as a bin index or a die face, so the
+    distance to a known reference distribution is measured directly instead of in a learned feature space as in FID.
+  links:
+    - name: paper
+      url: https://arxiv.org/abs/2608.16829
+
+- title: "PROWL-MARL: Active Failure-Driven Continual Learning for Multi-Agent World Models"
+  short: PROWL-MARL
+  authors: Ahmet H. Güzel, Jenny Seidenschwarz, Jeffrey Hawke, Ilija Bogunovic
+  venue: NeurIPS 2026 Workshop on Continual World Models
+  year: 2026
+  selected: true
+  description: >-
+    Continual training on new experience does not by itself fix a world model's important mistakes, since most new
+    data comes from what the current policy already does. PROWL-MARL adds a developer policy that searches for
+    trajectories the world model predicts poorly and prioritizes them for the next updates. On six SMACv2 scenarios,
+    this targeted repair improves held-out reward and observation prediction and leads to stronger downstream policies.
+  links:
+    - name: paper
+      url: https://openreview.net/forum?id=zMg1DbxZ0d
+
+- title: "PROWL: Prioritized Regret-Driven Optimization for World Model Learning"
+  authors: Ahmet H. Güzel, Jenny Seidenschwarz, Benjamin Graham, Jonathan Sadeghi, Jeffrey Hawke, Ilija Bogunovic
+  venue: arXiv
+  year: 2026
+  image: imgs/thumbs/prowl.jpg
+  selected: true
+  description: >-
+    A co-evolved min-max framework that uses a KL-constrained adversarial curriculum to expose and patch high-error
+    failure modes of diffusion-based video world models. A Prioritized Adversarial Trajectory buffer ranks interactions
+    by prediction regret and learning progress, turning rare, interaction-critical transitions into a stable training
+    signal and improving out-of-distribution robustness over passive pretraining.
+  links:
+    - name: paper
+      url: https://arxiv.org/abs/2605.18803
+    - name: blog
+      url: https://odyssey.ml/introducing-prowl
+
+- title: "DynOMo: Online Point Tracking by Dynamic Online Monocular Gaussian Reconstruction"
+  authors: Jenny Seidenschwarz, Qunjie Zhou, Bardienus P. Duisterhof, Deva Ramanan, Laura Leal-Taixé
+  venue: 3DV
+  year: 2025
+  image: imgs/thumbs/dynomo.jpg
+  description: >-
+    Dynamic, online, monocular 3D reconstruction with Gaussian Splatting for online point tracking. Using depth, strong
+    semantic image features and physics-based priors enhanced with semantics, DynOMo produces emerging trajectories and
+    extends the reconstructed world as the video progresses.
+  links:
+    - name: paper
+      url: https://arxiv.org/abs/2409.02104
+    - name: code
+      url: https://github.com/dvl-tum/DynOMo
+    - name: project page
+      url: https://jennyseidenschwarz.github.io/DynOMo.github.io/
+
+- title: "DeformGS: Scene Flow in Highly Deformable Scenes for Deformable Object Manipulation"
+  authors: Bardienus P. Duisterhof, Mandi Zhao, Yunchao Yao, Jia-Wei Liu, Jenny Seidenschwarz, Mike Zheng Shou, Deva Ramanan, Shuran Song, Stan Birchfield, Bowen Wen, Jeffrey Ichnowski
+  venue: WAFR
+  year: 2024
+  image: imgs/thumbs/deformgs.jpg
+  description: >-
+    Dense 3D tracking of deformable objects with 3D Gaussians in a multi-camera setup, so that robots can learn to fold,
+    drape or reposition them. DeformGS combines a neural deformation function with physics-inspired regularization.
+  links:
+    - name: paper
+      url: https://deformgs.github.io/paper.pdf
+    - name: code
+      url: https://github.com/momentum-robotics-lab/deformgs
+    - name: project page
+      url: https://deformgs.github.io
+
+- title: "SeMoLi: What Moves Together Belongs Together"
+  authors: Jenny Seidenschwarz, Aljoša Ošep, Francesco Ferroni, Simon Lucey, Laura Leal-Taixé
+  venue: CVPR
+  year: 2024
+  image: imgs/thumbs/semoli.jpg
+  selected: true
+  description: >-
+    A data-driven take on motion-inspired pseudo-labeling for LiDAR-based object detection. We use recent advances in
+    scene flow estimation to obtain point trajectories and extract long-term, class-agnostic motion patterns from them.
+  links:
+    - name: paper
+      url: https://arxiv.org/abs/2402.19463
+    - name: code
+      url: https://github.com/dvl-tum/SeMoLi
+    - name: project page
+      url: https://research.nvidia.com/labs/dvl/projects/semoli
+
+- title: "Simple Cues Lead to a Strong Multi-Object Tracker"
+  authors: Jenny Seidenschwarz, Guillem Brasó, Victor Castro Serrano, Ismail Elezi, Laura Leal-Taixé
+  venue: CVPR
+  year: 2023
+  image: imgs/thumbs/ghost.jpg
+  description: >-
+    Can good old tracking-by-detection match end-to-end trackers? We propose two key ingredients that let a standard
+    re-identification network excel at appearance-based tracking, and analyse its failure cases in depth.
+  links:
+    - name: paper
+      url: https://arxiv.org/abs/2206.04656
+    - name: code
+      url: https://github.com/dvl-tum/GHOST
+
+- title: "The Group Loss++: A Deeper Look into Group Loss for Deep Metric Learning"
+  authors: Ismail Elezi*, Jenny Seidenschwarz*, Laurin Wagner*, Sebastiano Vascon, Alessandro Torcinovich, Marcello Pelillo, Laura Leal-Taixé
+  venue: TPAMI
+  year: 2022
+  image: imgs/thumbs/grouploss.jpg
+  description: >-
+    Building on the Group Loss, a loss based on differentiable label propagation, we design inference strategies
+    tailored to it (Group Loss++) and present a unified model for clustering, image retrieval and person
+    re-identification.
+  links:
+    - name: paper
+      url: https://arxiv.org/abs/2204.01509
+
+- title: "Learning Intra-Batch Connections for Deep Metric Learning"
+  authors: Jenny Seidenschwarz, Ismail Elezi, Laura Leal-Taixé
+  venue: ICML
+  year: 2021
+  image: imgs/thumbs/intrabatch.jpg
+  description: >-
+    A message passing network that takes all relations in a mini-batch into account to refine the embeddings of every
+    sample. Since not all samples matter equally for the decision boundary, an attention mechanism weighs the messages.
+  links:
+    - name: paper
+      url: https://arxiv.org/abs/2102.07753
+    - name: code
+      url: https://github.com/dvl-tum/intra_batch

@@ -1,0 +1,30 @@
+---
+layout: page
+title: Talks
+subtitle: Invited talks, workshop presentations and tutorials.
+---
+
+{%- assign by_year = site.data.talks | group_by: "year" -%}
+{%- for group in by_year -%}
+<section class="year-group">
+  <h2 class="year-label">{{ group.name }}</h2>
+  <div class="talk-list">
+    {%- for talk in group.items -%}
+    <article class="talk{% if talk.image %} talk--media{% endif %}">
+      {%- if talk.image -%}
+      <a class="talk-thumb" href="{{ talk.video | default: talk.url }}" aria-label="Watch: {{ talk.title }}">
+        <img src="{{ talk.image | relative_url }}" alt="" loading="lazy">
+        {%- if talk.video -%}<span class="play">{% include icon.html name="play" %}</span>{%- endif -%}
+      </a>
+      {%- endif -%}
+      <div class="talk-body">
+        <h3 class="talk-title">{{ talk.title }}</h3>
+        <p class="talk-event">{% if talk.url %}<a href="{{ talk.url }}">{{ talk.event }}</a>{% else %}{{ talk.event }}{% endif %}{% if talk.place %} &middot; {{ talk.place }}{% endif %}</p>
+        {%- if talk.description -%}<p class="talk-desc">{{ talk.description }}</p>{%- endif -%}
+        {%- if talk.video -%}<p class="pub-links"><a class="pill" href="{{ talk.video }}">video</a></p>{%- endif -%}
+      </div>
+    </article>
+    {%- endfor -%}
+  </div>
+</section>
+{%- endfor -%}

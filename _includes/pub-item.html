@@ -1,0 +1,24 @@
+{%- assign pub = include.pub -%}
+{%- assign first_link = pub.links | first -%}
+<article class="pub{% if include.compact %} pub--compact{% endif %}">
+  <a class="pub-thumb{% unless pub.image %} pub-thumb--text{% endunless %}" href="{{ first_link.url }}" tabindex="-1" aria-hidden="true">
+    {%- if pub.image -%}
+      <img src="{{ pub.image | relative_url }}" alt="" loading="lazy">
+    {%- else -%}
+      <span>{{ pub.short | default: pub.venue }}</span>
+    {%- endif -%}
+  </a>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="{{ first_link.url }}">{{ pub.title }}</a></h3>
+    <p class="pub-authors">{{ pub.authors | replace: "Jenny Seidenschwarz", "<strong>Jenny Seidenschwarz</strong>" }}</p>
+    <p class="pub-venue"><span class="badge">{{ pub.venue }}{% unless pub.venue contains pub.year %} {{ pub.year }}{% endunless %}</span></p>
+    {%- unless include.compact -%}
+      {%- if pub.description -%}<p class="pub-desc">{{ pub.description }}</p>{%- endif -%}
+    {%- endunless -%}
+    {%- if pub.links -%}
+    <p class="pub-links">
+      {%- for l in pub.links -%}<a class="pill" href="{{ l.url }}">{{ l.name }}</a>{%- endfor -%}
+    </p>
+    {%- endif -%}
+  </div>
+</article>
