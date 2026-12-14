@@ -8,6 +8,7 @@
   authors: Jonathan Sadeghi, Jenny Seidenschwarz, Jesse Allardice, Sirish Srinivasan, Benjamin Graham, Jeffrey Hawke
   venue: arXiv
   year: 2026
+  image: imgs/thumbs/calibench.jpg
   selected: true
   description: >-
     A benchmark for whether video world models reproduce the outcome distributions of stochastic physical events.
