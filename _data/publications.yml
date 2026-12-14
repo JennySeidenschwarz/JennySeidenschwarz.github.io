@@ -23,6 +23,7 @@
   authors: Ahmet H. Güzel, Jenny Seidenschwarz, Jeffrey Hawke, Ilija Bogunovic
   venue: NeurIPS 2026 Workshop on Continual World Models
   year: 2026
+  image: imgs/thumbs/prowl-marl.jpg
   selected: true
   description: >-
     Continual training on new experience does not by itself fix a world model's important mistakes, since most new
